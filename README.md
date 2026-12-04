@@ -307,19 +307,3 @@ TRANSCRIPTOMICS_PROJECT/
 - Extension to precision oncology applications.
 
 ---
-
-## Author
-
-**Muskan Ray**
-
-Bioinformatics | Computational Biology | Machine Learning | Cancer Genomics
-
-GitHub: https://github.com/Aashu970
-
-Portfolio: https://muskan-ray-bioinformatic-l3rohf1.gamma.site/
-
----
-
-## Disclaimer
-
-This project was conducted for research and educational purposes to demonstrate the application of transcriptomics, network biology, machine learning, and survival analysis approaches for biomarker discovery and prognostic modeling in breast cancer.
